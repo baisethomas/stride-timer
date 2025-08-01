@@ -181,18 +181,18 @@ export default function Home() {
         {/* Workout Preview */}
         <Card className="bg-gray-800 border-0 rounded-2xl">
           <CardContent className="p-6">
-            <h3 className="text-lg font-semibold mb-3 text-gray-300">Workout Preview</h3>
+            <h3 className="text-lg font-semibold mb-3 text-white">Workout Preview</h3>
             <div className="space-y-2 text-sm">
               <div className="flex justify-between">
-                <span>Total Duration:</span>
-                <span className="font-mono">{formatTime(totalDuration)}</span>
+                <span className="text-white">Total Duration:</span>
+                <span className="font-mono text-white">{formatTime(totalDuration)}</span>
               </div>
               <div className="flex justify-between">
-                <span>Run Time:</span>
+                <span className="text-white">Run Time:</span>
                 <span className="font-mono text-run">{formatTime(totalRunTime)}</span>
               </div>
               <div className="flex justify-between">
-                <span>Walk Time:</span>
+                <span className="text-white">Walk Time:</span>
                 <span className="font-mono text-walk">{formatTime(totalWalkTime)}</span>
               </div>
             </div>
