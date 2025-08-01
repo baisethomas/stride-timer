@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0, 0%, 100%);
+  --foreground: hsl(20, 14.3%, 4.1%);
+  --muted: hsl(60, 4.8%, 95.9%);
+  --muted-foreground: hsl(25, 5.3%, 44.7%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(20, 14.3%, 4.1%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(20, 14.3%, 4.1%);
+  --border: hsl(20, 5.9%, 90%);
+  --input: hsl(20, 5.9%, 90%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(60, 4.8%, 95.9%);
+  --secondary-foreground: hsl(24, 9.8%, 10%);
+  --accent: hsl(60, 4.8%, 95.9%);
+  --accent-foreground: hsl(24, 9.8%, 10%);
+  --destructive: hsl(0, 84.2%, 60.2%);
+  --destructive-foreground: hsl(60, 9.1%, 97.8%);
+  --ring: hsl(20, 14.3%, 4.1%);
+  --radius: 1rem;
+  
+  /* Custom app colors */
+  --run-color: hsl(122, 39%, 33%);
+  --walk-color: hsl(36, 100%, 50%);
+  --control-color: hsl(207, 90%, 54%);
+  --dark-bg: hsl(0, 0%, 7%);
+  --card-dark: hsl(0, 0%, 12%);
+}
+
+.dark {
+  --background: hsl(240, 10%, 3.9%);
+  --foreground: hsl(0, 0%, 98%);
+  --muted: hsl(240, 3.7%, 15.9%);
+  --muted-foreground: hsl(240, 5%, 64.9%);
+  --popover: hsl(240, 10%, 3.9%);
+  --popover-foreground: hsl(0, 0%, 98%);
+  --card: hsl(240, 10%, 3.9%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --border: hsl(240, 3.7%, 15.9%);
+  --input: hsl(240, 3.7%, 15.9%);
+  --primary: hsl(207, 90%, 54%);
+  --primary-foreground: hsl(211, 100%, 99%);
+  --secondary: hsl(240, 3.7%, 15.9%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --accent: hsl(240, 3.7%, 15.9%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --ring: hsl(240, 4.9%, 83.9%);
+  --radius: 1rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-dark-bg text-white;
+    background-color: var(--dark-bg);
+    color: white;
+  }
+
+  button {
+    min-height: 48px;
+    min-width: 48px;
+  }
+
+  button:focus {
+    outline: 3px solid #ffffff;
+    outline-offset: 2px;
+  }
+
+  .workout-screen {
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: var(--card-dark);
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: hsl(0, 0%, 33%);
+    border-radius: 4px;
+  }
+}
+
+@layer utilities {
+  .bg-run {
+    background-color: var(--run-color);
+  }
+  
+  .bg-walk {
+    background-color: var(--walk-color);
+  }
+  
+  .bg-control {
+    background-color: var(--control-color);
+  }
+  
+  .bg-dark-bg {
+    background-color: var(--dark-bg);
+  }
+  
+  .bg-card-dark {
+    background-color: var(--card-dark);
+  }
+  
+  .text-run {
+    color: var(--run-color);
+  }
+  
+  .text-walk {
+    color: var(--walk-color);
+  }
+  
+  .text-control {
+    color: var(--control-color);
+  }
+  
+  .phase-indicator {
+    box-shadow: inset 0 -4px 0 rgba(0,0,0,0.2);
+  }
+}
